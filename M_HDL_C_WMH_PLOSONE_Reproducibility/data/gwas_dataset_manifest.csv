@@ -1,0 +1,7 @@
+dataset_role,trait,gwas_id,author_year,population,sample_size,use_in_study,source
+Exposure,Cholesterol in medium HDL particles,met-d-M_HDL_C,Borges CM 2020,European,115078,Main exposure,OpenGWAS/Nightingale
+Covariate exposure,Ratio of triglycerides to phosphoglycerides,met-d-TG_by_PG,Borges CM 2020,European,114999,MVMR,OpenGWAS/Nightingale
+Covariate exposure,Average diameter for VLDL particles,met-d-VLDL_size,Borges CM 2020,European,115078,MVMR,OpenGWAS/Nightingale
+Primary outcome,White matter hyperintensity volume,ubm-b-1437,Elliott LT 2021,European,32114,Primary WMH outcome,OpenGWAS/UK Biobank imaging
+Secondary outcome,Lacunar stroke,ebi-a-GCST90014122,Traylor M 2021,European,225419,Secondary outcome,OpenGWAS
+Secondary outcome,Lacunar stroke,ebi-a-GCST90014123,Traylor M 2021,Mixed ancestry,232596,Sensitivity/secondary outcome,OpenGWAS

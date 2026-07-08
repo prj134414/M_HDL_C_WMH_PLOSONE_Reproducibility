@@ -1,0 +1,6 @@
+expected_file_or_source,purpose,redistributable,required_key_fields,notes
+ADNINIGHTINGALE2_03Jun2026.csv or equivalent ADNI Nightingale export,Baseline Nightingale metabolites,No,"RID,VISCODE2,M_HDL_C,TG_by_PG,VLDL_size,sample_type or specimen type",Obtain from ADNI; retain baseline records and exclude EDTA plasma as in manuscript.
+UCD_WMH_04Jun2026.csv or equivalent ADNI-GO/ADNI2 UCD WMH file,Main later-phase WMH analysis,No,"RID,scan/exam date,TOTAL_WMH,CEREBRUM_TCV",Use scan closest to metabolomics date within 90 days.
+UCD_ADNI1_WMH_04Jun2026.csv or equivalent ADNI1 UCD WMH file,ADNI1 sensitivity analysis,No,"RID,scan/exam date,WHITMATHYP",Analysed separately because WMH processing differs from later phases.
+ADNIMERGE/ADSL/PTDEMOG/DXSUM/clinical exports,Clinical covariates,No,"RID,age,sex,education,diagnosis,BMI,blood pressure,hypertension,diabetes,smoking",Use approved ADNI data and harmonize names to script expectations or edit mapping section.
+APOE genotype export or ADNIMERGE APOE variables,APOE epsilon 4 carrier status,No,"RID,APOE genotype or APOE4",APOE4 coded 1 for at least one epsilon 4 allele and 0 otherwise.

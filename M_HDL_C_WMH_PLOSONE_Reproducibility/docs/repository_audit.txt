@@ -1,0 +1,6 @@
+Repository audit:
+- No ADNI raw individual-level data included.
+- No OpenGWAS token or .Renviron included.
+- No local absolute C:/Users paths included in scripts.
+- No 1000 Genomes PLINK reference files or large LD matrices included.
+- Derived summary-level results are included in data/derived_public/.

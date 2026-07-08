@@ -1,0 +1,250 @@
+id,trait,author,year,population,sample_size
+met-d-XXL_VLDL_TG_pct,Triglycerides to total lipids ratio in chylomicrons and extremely large VLDL,Borges CM,2020,European,111631
+met-d-M_HDL_TG_pct,Triglycerides to total lipids ratio in medium HDL,Borges CM,2020,European,115078
+met-d-XL_HDL_PL_pct,Phospholipids to total lipids ratio in very large HDL,Borges CM,2020,European,115053
+met-d-IDL_PL,Phospholipids in IDL,Borges CM,2020,European,115078
+met-d-L_HDL_CE_pct,Cholesteryl esters to total lipids ratio in large HDL,Borges CM,2020,European,115078
+met-d-LA,Linoleic acid,Borges CM,2020,European,114999
+met-d-XL_HDL_CE,Cholesteryl esters in very large HDL,Borges CM,2020,European,115078
+met-d-XXL_VLDL_C_pct,Cholesterol to total lipids ratio in chylomicrons and extremely large VLDL,Borges CM,2020,European,111631
+met-d-XS_VLDL_CE_pct,Cholesteryl esters to total lipids ratio in very small VLDL,Borges CM,2020,European,115078
+met-d-L_VLDL_C_pct,Cholesterol to total lipids ratio in large VLDL,Borges CM,2020,European,115067
+met-d-M_HDL_TG,Triglycerides in medium HDL,Borges CM,2020,European,115078
+met-d-XS_VLDL_C_pct,Cholesterol to total lipids ratio in very small VLDL,Borges CM,2020,European,115078
+met-d-Total_CE,Total esterified cholesterol,Borges CM,2020,European,115078
+met-d-S_VLDL_FC,Free cholesterol in small VLDL,Borges CM,2020,European,115078
+met-d-Leu,Leucine,Borges CM,2020,European,115074
+met-d-XXL_VLDL_P,Concentration of chylomicrons and extremely large VLDL particles,Borges CM,2020,European,115078
+met-d-VLDL_L,Total lipids in VLDL,Borges CM,2020,European,115078
+met-d-Total_BCAA,Total concentration of branched-chain amino acids (leucine + isoleucine + valine),Borges CM,2020,European,115047
+met-d-M_LDL_FC_pct,Free cholesterol to total lipids ratio in medium LDL,Borges CM,2020,European,115078
+met-d-M_LDL_PL_pct,Phospholipids to total lipids ratio in medium LDL,Borges CM,2020,European,115078
+met-d-M_LDL_TG_pct,Triglycerides to total lipids ratio in medium LDL,Borges CM,2020,European,115078
+met-d-DHA_pct,Ratio of docosahexaenoic acid to total fatty acids,Borges CM,2020,European,114999
+met-d-L_HDL_PL,Phospholipids in large HDL,Borges CM,2020,European,115078
+met-d-VLDL_size,Average diameter for VLDL particles,Borges CM,2020,European,115078
+met-d-S_HDL_FC,Free cholesterol in small HDL,Borges CM,2020,European,115078
+met-d-XL_VLDL_C,Cholesterol in very large VLDL,Borges CM,2020,European,115078
+met-d-M_HDL_C_pct,Cholesterol to total lipids ratio in medium HDL,Borges CM,2020,European,115078
+met-d-Unsaturation,Degree of unsaturation,Borges CM,2020,European,114999
+met-d-S_HDL_L,Total lipids in small HDL,Borges CM,2020,European,115078
+met-d-S_HDL_TG_pct,Triglycerides to total lipids ratio in small HDL,Borges CM,2020,European,115078
+met-d-Total_L,Total lipids in lipoprotein particles,Borges CM,2020,European,115078
+met-d-XL_HDL_PL,Phospholipids in very large HDL,Borges CM,2020,European,115078
+met-d-M_LDL_CE,Cholesteryl esters in medium LDL,Borges CM,2020,European,115078
+met-d-M_HDL_C,Cholesterol in medium HDL,Borges CM,2020,European,115078
+met-d-XL_VLDL_TG,Triglycerides in very large VLDL,Borges CM,2020,European,115078
+met-d-L_VLDL_L,Total lipids in large VLDL,Borges CM,2020,European,115078
+met-d-ApoB_by_ApoA1,Ratio of apolipoprotein B to apolipoprotein A1,Borges CM,2020,European,115078
+met-d-DHA,Docosahexaenoic acid,Borges CM,2020,European,114999
+met-d-S_VLDL_CE_pct,Cholesteryl esters to total lipids ratio in small VLDL,Borges CM,2020,European,115078
+met-d-L_LDL_PL,Phospholipids in large LDL,Borges CM,2020,European,115078
+met-d-Sphingomyelins,Sphingomyelins,Borges CM,2020,European,114999
+met-d-LDL_FC,Free cholesterol in LDL,Borges CM,2020,European,115078
+met-d-XL_HDL_C,Cholesterol in very large HDL,Borges CM,2020,European,115078
+met-d-SFA_pct,Ratio of saturated fatty acids to total fatty acids,Borges CM,2020,European,114999
+met-d-L_LDL_L,Total lipids in large LDL,Borges CM,2020,European,115078
+met-d-L_VLDL_CE,Cholesteryl esters in large VLDL,Borges CM,2020,European,115078
+met-d-L_HDL_PL_pct,Phospholipids to total lipids ratio in large HDL,Borges CM,2020,European,115078
+met-d-S_LDL_C,Cholesterol in small LDL,Borges CM,2020,European,115078
+met-d-Omega_3_pct,Ratio of omega-3 fatty acids to total fatty acids,Borges CM,2020,European,114999
+met-d-M_LDL_C,Cholesterol in medium LDL,Borges CM,2020,European,115078
+met-d-Lactate,Lactate,Borges CM,2020,European,114802
+met-d-HDL_TG,Triglycerides in HDL,Borges CM,2020,European,115078
+met-d-XL_VLDL_PL_pct,Phospholipids to total lipids ratio in very large VLDL,Borges CM,2020,European,114155
+met-d-XXL_VLDL_FC,Free cholesterol in chylomicrons and extremely large VLDL,Borges CM,2020,European,115078
+met-d-HDL_P,Concentration of HDL particles,Borges CM,2020,European,115078
+met-d-GlycA,Glycoprotein acetyls,Borges CM,2020,European,115078
+met-d-L_LDL_CE_pct,Cholesteryl esters to total lipids ratio in large LDL,Borges CM,2020,European,115078
+met-d-XXL_VLDL_CE_pct,Cholesteryl esters to total lipids ratio in chylomicrons and extremely large VLDL,Borges CM,2020,European,111631
+met-d-Total_P,Total concentration of lipoprotein particles,Borges CM,2020,European,115078
+met-d-XXL_VLDL_PL_pct,Phospholipids to total lipids ratio in chylomicrons and extremely large VLDL,Borges CM,2020,European,111631
+met-d-XS_VLDL_C,Cholesterol in very small VLDL,Borges CM,2020,European,115078
+met-d-L_VLDL_C,Cholesterol in large VLDL,Borges CM,2020,European,115078
+met-d-VLDL_PL,Phospholipids in VLDL,Borges CM,2020,European,115078
+met-d-non_HDL_C,Total cholesterol minus HDL-C,Borges CM,2020,European,115078
+met-d-TG_by_PG,Ratio of triglycerides to phosphoglycerides,Borges CM,2020,European,114999
+met-d-XL_VLDL_C_pct,Cholesterol to total lipids ratio in very large VLDL,Borges CM,2020,European,114155
+met-d-M_VLDL_TG_pct,Triglycerides to total lipids ratio in medium VLDL,Borges CM,2020,European,115078
+met-d-LDL_P,Concentration of LDL particles,Borges CM,2020,European,115078
+met-d-Gln,Glutamine,Borges CM,2020,European,114750
+met-d-S_HDL_C_pct,Cholesterol to total lipids ratio in small HDL,Borges CM,2020,European,115078
+met-d-S_LDL_PL,Phospholipids in small LDL,Borges CM,2020,European,115078
+met-d-S_HDL_PL_pct,Phospholipids to total lipids ratio in small HDL,Borges CM,2020,European,115078
+met-d-S_VLDL_L,Total lipids in small VLDL,Borges CM,2020,European,115078
+met-d-XL_VLDL_CE,Cholesteryl esters in very large VLDL,Borges CM,2020,European,115078
+met-d-XL_VLDL_CE_pct,Cholesteryl esters to total lipids ratio in very large VLDL,Borges CM,2020,European,114155
+met-d-XS_VLDL_FC,Free cholesterol in very small VLDL,Borges CM,2020,European,115078
+met-d-M_LDL_PL,Phospholipids in medium LDL,Borges CM,2020,European,115078
+met-d-VLDL_FC,Free cholesterol in VLDL,Borges CM,2020,European,115078
+met-d-XL_HDL_FC,Free cholesterol in very large HDL,Borges CM,2020,European,115078
+met-d-IDL_TG_pct,Triglycerides to total lipids ratio in IDL,Borges CM,2020,European,115078
+met-d-LA_pct,Ratio of linoleic acid to total fatty acids,Borges CM,2020,European,114999
+met-d-M_VLDL_PL_pct,Phospholipids to total lipids ratio in medium VLDL,Borges CM,2020,European,115078
+met-d-PUFA_by_MUFA,Ratio of polyunsaturated fatty acids to monounsaturated fatty acids,Borges CM,2020,European,114999
+met-d-IDL_CE,Cholesteryl esters in IDL,Borges CM,2020,European,115078
+met-d-L_HDL_L,Total lipids in large HDL,Borges CM,2020,European,115078
+met-d-LDL_L,Total lipids in LDL,Borges CM,2020,European,115078
+met-d-M_VLDL_P,Concentration of medium VLDL particles,Borges CM,2020,European,115078
+met-d-Omega_6_by_Omega_3,Ratio of omega-6 fatty acids to omega-3 fatty acids,Borges CM,2020,European,114999
+met-d-IDL_CE_pct,Cholesteryl esters to total lipids ratio in IDL,Borges CM,2020,European,115078
+met-d-L_LDL_TG_pct,Triglycerides to total lipids ratio in large LDL,Borges CM,2020,European,115078
+met-d-L_VLDL_CE_pct,Cholesteryl esters to total lipids ratio in large VLDL,Borges CM,2020,European,115067
+met-d-Acetone,Acetone,Borges CM,2020,European,115075
+met-d-IDL_L,Total lipids in IDL,Borges CM,2020,European,115078
+met-d-XL_HDL_FC_pct,Free cholesterol to total lipids ratio in very large HDL,Borges CM,2020,European,115053
+met-d-Omega_3,Omega-3 fatty acids,Borges CM,2020,European,114999
+met-d-IDL_TG,Triglycerides in IDL,Borges CM,2020,European,115078
+met-d-M_VLDL_L,Total lipids in medium VLDL,Borges CM,2020,European,115078
+met-d-Total_TG,Total triglycerides,Borges CM,2020,European,115078
+met-d-XL_HDL_CE_pct,Cholesteryl esters to total lipids ratio in very large HDL,Borges CM,2020,European,115053
+met-d-S_LDL_FC_pct,Free cholesterol to total lipids ratio in small LDL,Borges CM,2020,European,115078
+met-d-HDL_CE,Cholesteryl esters in HDL,Borges CM,2020,European,115078
+met-d-M_LDL_TG,Triglycerides in medium LDL,Borges CM,2020,European,115078
+met-d-L_VLDL_FC_pct,Free cholesterol to total lipids ratio in large VLDL,Borges CM,2020,European,115067
+met-d-XL_VLDL_L,Total lipids in very large VLDL,Borges CM,2020,European,115078
+met-d-XXL_VLDL_TG,Triglycerides in chylomicrons and extremely large VLDL,Borges CM,2020,European,115078
+met-d-IDL_PL_pct,Phospholipids to total lipids ratio in IDL,Borges CM,2020,European,115078
+met-d-XS_VLDL_P,Concentration of very small VLDL particles,Borges CM,2020,European,115078
+met-d-Total_FA,Total fatty acids,Borges CM,2020,European,114999
+met-d-XL_VLDL_PL,Phospholipids in very large VLDL,Borges CM,2020,European,115078
+met-d-L_LDL_CE,Cholesteryl esters in large LDL,Borges CM,2020,European,115078
+met-d-L_HDL_C_pct,Cholesterol to total lipids ratio in large HDL,Borges CM,2020,European,115078
+met-d-Gly,Glycine,Borges CM,2020,European,114972
+met-d-L_HDL_C,Cholesterol in large HDL,Borges CM,2020,European,115078
+met-d-XL_VLDL_TG_pct,Triglycerides to total lipids ratio in very large VLDL,Borges CM,2020,European,114155
+met-d-S_VLDL_C,Cholesterol in small VLDL,Borges CM,2020,European,115078
+met-d-PUFA,Polyunsaturated fatty acids,Borges CM,2020,European,114999
+met-d-IDL_C,Cholesterol in IDL,Borges CM,2020,European,115078
+met-d-XL_VLDL_P,Concentration of very large VLDL particles,Borges CM,2020,European,115078
+met-d-S_HDL_CE,Cholesteryl esters in small HDL,Borges CM,2020,European,115078
+met-d-ApoA1,Apolipoprotein A1,Borges CM,2020,European,115078
+met-d-S_LDL_L,Total lipids in small LDL,Borges CM,2020,European,115078
+met-d-L_LDL_C_pct,Cholesterol to total lipids ratio in large LDL,Borges CM,2020,European,115078
+met-d-S_LDL_TG,Triglycerides in small LDL,Borges CM,2020,European,115078
+met-d-LDL_size,Average diameter for LDL particles,Borges CM,2020,European,115078
+met-d-M_HDL_PL_pct,Phospholipids to total lipids ratio in medium HDL,Borges CM,2020,European,115078
+met-d-L_HDL_FC,Free cholesterol in large HDL,Borges CM,2020,European,115078
+met-d-S_VLDL_FC_pct,Free cholesterol to total lipids ratio in small VLDL,Borges CM,2020,European,115078
+met-d-Omega_6_pct,Ratio of omega-6 fatty acids to total fatty acids,Borges CM,2020,European,114999
+met-d-XXL_VLDL_C,Cholesterol in chylomicrons and extremely large VLDL,Borges CM,2020,European,115078
+met-d-Ile,Isoleucine,Borges CM,2020,European,115075
+met-d-S_HDL_P,Concentration of small HDL particles,Borges CM,2020,European,115078
+met-d-XXL_VLDL_PL,Phospholipids in chylomicrons and extremely large VLDL,Borges CM,2020,European,115078
+met-d-S_HDL_FC_pct,Free cholesterol to total lipids ratio in small HDL,Borges CM,2020,European,115078
+met-d-M_HDL_FC_pct,Free cholesterol to total lipids ratio in medium HDL,Borges CM,2020,European,115078
+met-d-L_LDL_TG,Triglycerides in large LDL,Borges CM,2020,European,115078
+met-d-Phe,Phenylalanine,Borges CM,2020,European,115025
+met-d-ApoB,Apolipoprotein B,Borges CM,2020,European,115078
+met-d-S_VLDL_TG,Triglycerides in small VLDL,Borges CM,2020,European,115078
+met-d-M_HDL_P,Concentration of medium HDL particles,Borges CM,2020,European,115078
+met-d-XL_HDL_L,Total lipids in very large HDL,Borges CM,2020,European,115078
+met-d-PUFA_pct,Ratio of polyunsaturated fatty acids to total fatty acids,Borges CM,2020,European,114999
+met-d-XL_HDL_TG,Triglycerides in very large HDL,Borges CM,2020,European,115078
+met-d-S_VLDL_P,Concentration of small VLDL particles,Borges CM,2020,European,115078
+met-d-M_VLDL_CE,Cholesteryl esters in medium VLDL,Borges CM,2020,European,115078
+met-d-L_HDL_CE,Cholesteryl esters in large HDL,Borges CM,2020,European,115078
+met-d-IDL_C_pct,Cholesterol to total lipids ratio in IDL,Borges CM,2020,European,115078
+met-d-S_LDL_CE,Cholesteryl esters in small LDL,Borges CM,2020,European,115078
+met-d-Tyr,Tyrosine,Borges CM,2020,European,114911
+met-d-L_LDL_FC_pct,Free cholesterol to total lipids ratio in large LDL,Borges CM,2020,European,115078
+met-d-Acetate,Acetate,Borges CM,2020,European,115046
+met-d-IDL_P,Concentration of IDL particles,Borges CM,2020,European,115078
+met-d-Acetoacetate,Acetoacetate,Borges CM,2020,European,115075
+met-d-Phosphoglyc,Phosphoglycerides,Borges CM,2020,European,114999
+met-d-L_HDL_P,Concentration of large HDL particles,Borges CM,2020,European,115078
+met-d-L_VLDL_TG,Triglycerides in large VLDL,Borges CM,2020,European,115078
+met-d-VLDL_P,Concentration of VLDL particles,Borges CM,2020,European,115078
+met-d-XS_VLDL_L,Total lipids in very small VLDL,Borges CM,2020,European,115078
+met-d-XL_HDL_C_pct,Cholesterol to total lipids ratio in very large HDL,Borges CM,2020,European,115053
+met-d-HDL_C,HDL cholesterol,Borges CM,2020,European,115078
+met-d-Pyruvate,Pyruvate,Borges CM,2020,European,114748
+met-d-S_VLDL_TG_pct,Triglycerides to total lipids ratio in small VLDL,Borges CM,2020,European,115078
+met-d-His,Histidine,Borges CM,2020,European,114895
+met-d-M_HDL_FC,Free cholesterol in medium HDL,Borges CM,2020,European,115078
+met-d-L_HDL_FC_pct,Free cholesterol to total lipids ratio in large HDL,Borges CM,2020,European,115078
+met-d-S_LDL_FC,Free cholesterol in small LDL,Borges CM,2020,European,115078
+met-d-XL_VLDL_FC_pct,Free cholesterol to total lipids ratio in very large VLDL,Borges CM,2020,European,114155
+met-d-L_LDL_PL_pct,Phospholipids to total lipids ratio in large LDL,Borges CM,2020,European,115078
+met-d-XXL_VLDL_FC_pct,Free cholesterol to total lipids ratio in chylomicrons and extremely large VLDL,Borges CM,2020,European,111631
+met-d-S_HDL_C,Cholesterol in small HDL,Borges CM,2020,European,115078
+met-d-Phosphatidylc,Phosphatidylcholines,Borges CM,2020,European,114999
+met-d-LDL_CE,Cholesteryl esters in LDL,Borges CM,2020,European,115078
+met-d-XS_VLDL_PL,Phospholipids in very small VLDL,Borges CM,2020,European,115078
+met-d-S_LDL_CE_pct,Cholesteryl esters to total lipids ratio in small LDL,Borges CM,2020,European,115078
+met-d-Cholines,Total cholines,Borges CM,2020,European,114999
+met-d-L_HDL_TG,Triglycerides in large HDL,Borges CM,2020,European,115078
+met-d-Omega_6,Omega-6 fatty acids,Borges CM,2020,European,114999
+met-d-L_LDL_FC,Free cholesterol in large LDL,Borges CM,2020,European,115078
+met-d-Remnant_C,"Remnant cholesterol (non-HDL, non-LDL -cholesterol)",Borges CM,2020,European,115078
+met-d-XS_VLDL_TG,Triglycerides in very small VLDL,Borges CM,2020,European,115078
+met-d-M_LDL_C_pct,Cholesterol to total lipids ratio in medium LDL,Borges CM,2020,European,115078
+met-d-VLDL_TG,Triglycerides in VLDL,Borges CM,2020,European,115078
+met-d-SFA,Saturated fatty acids,Borges CM,2020,European,114999
+met-d-L_HDL_TG_pct,Triglycerides to total lipids ratio in large HDL,Borges CM,2020,European,115078
+met-d-HDL_FC,Free cholesterol in HDL,Borges CM,2020,European,115078
+met-d-VLDL_CE,Cholesteryl esters in VLDL,Borges CM,2020,European,115078
+met-d-XXL_VLDL_L,Total lipids in chylomicrons and extremely large VLDL,Borges CM,2020,European,115078
+met-d-IDL_FC_pct,Free cholesterol to total lipids ratio in IDL,Borges CM,2020,European,115078
+met-d-LDL_TG,Triglycerides in LDL,Borges CM,2020,European,115078
+met-d-XL_VLDL_FC,Free cholesterol in very large VLDL,Borges CM,2020,European,115078
+met-d-Creatinine,Creatinine,Borges CM,2020,European,110058
+met-d-M_VLDL_FC,Free cholesterol in medium VLDL,Borges CM,2020,European,115078
+met-d-HDL_PL,Phospholipids in HDL,Borges CM,2020,European,115078
+met-d-Citrate,Citrate,Borges CM,2020,European,115064
+met-d-L_VLDL_P,Concentration of large VLDL particles,Borges CM,2020,European,115078
+met-d-M_VLDL_C_pct,Cholesterol to total lipids ratio in medium VLDL,Borges CM,2020,European,115078
+met-d-L_VLDL_TG_pct,Triglycerides to total lipids ratio in large VLDL,Borges CM,2020,European,115067
+met-d-M_VLDL_TG,Triglycerides in medium VLDL,Borges CM,2020,European,115078
+met-d-Total_C,Total cholesterol,Borges CM,2020,European,115078
+met-d-M_LDL_CE_pct,Cholesteryl esters to total lipids ratio in medium LDL,Borges CM,2020,European,115078
+met-d-VLDL_C,VLDL cholesterol,Borges CM,2020,European,115078
+met-d-M_VLDL_CE_pct,Cholesteryl esters to total lipids ratio in medium VLDL,Borges CM,2020,European,115078
+met-d-Val,Valine,Borges CM,2020,European,115048
+met-d-XL_HDL_TG_pct,Triglycerides to total lipids ratio in very large HDL,Borges CM,2020,European,115053
+met-d-IDL_FC,Free cholesterol in IDL,Borges CM,2020,European,115078
+met-d-S_LDL_P,Concentration of small LDL particles,Borges CM,2020,European,115078
+met-d-M_LDL_FC,Free cholesterol in medium LDL,Borges CM,2020,European,115078
+met-d-bOHbutyrate,3-Hydroxybutyrate,Borges CM,2020,European,113595
+met-d-S_HDL_CE_pct,Cholesteryl esters to total lipids ratio in small HDL,Borges CM,2020,European,115078
+met-d-S_HDL_PL,Phospholipids in small HDL,Borges CM,2020,European,115078
+met-d-Ala,Alanine,Borges CM,2020,European,115074
+met-d-M_HDL_CE_pct,Cholesteryl esters to total lipids ratio in medium HDL,Borges CM,2020,European,115078
+met-d-M_VLDL_PL,Phospholipids in medium VLDL,Borges CM,2020,European,115078
+met-d-Albumin,Albumin,Borges CM,2020,European,115060
+met-d-XXL_VLDL_CE,Cholesteryl esters in chylomicrons and extremely large VLDL,Borges CM,2020,European,115078
+met-d-MUFA_pct,Ratio of monounsaturated fatty acids to total fatty acids,Borges CM,2020,European,114999
+met-d-Total_FC,Total free cholesterol,Borges CM,2020,European,115078
+met-d-M_VLDL_C,Cholesterol in medium VLDL,Borges CM,2020,European,115078
+met-d-M_HDL_L,Total lipids in medium HDL,Borges CM,2020,European,115078
+met-d-L_LDL_C,Cholesterol in large LDL,Borges CM,2020,European,115078
+met-d-Clinical_LDL_C,Clinical LDL cholesterol,Borges CM,2020,European,115078
+met-d-S_LDL_PL_pct,Phospholipids to total lipids ratio in small LDL,Borges CM,2020,European,115078
+met-d-M_HDL_CE,Cholesteryl esters in medium HDL,Borges CM,2020,European,115078
+met-d-LDL_PL,Phospholipids in LDL,Borges CM,2020,European,115078
+met-d-M_LDL_P,Concentration of medium LDL particles,Borges CM,2020,European,115078
+met-d-S_LDL_C_pct,Cholesterol to total lipids ratio in small LDL,Borges CM,2020,European,115078
+met-d-XS_VLDL_CE,Cholesteryl esters in very small VLDL,Borges CM,2020,European,115078
+met-d-HDL_size,Average diameter for HDL particles,Borges CM,2020,European,115078
+met-d-S_LDL_TG_pct,Triglycerides to total lipids ratio in small LDL,Borges CM,2020,European,115078
+met-d-L_LDL_P,Concentration of large LDL particles,Borges CM,2020,European,115078
+met-d-MUFA,Monounsaturated fatty acids,Borges CM,2020,European,114999
+met-d-Total_PL,Total phospholipids in lipoprotein particles,Borges CM,2020,European,115078
+met-d-XS_VLDL_TG_pct,Triglycerides to total lipids ratio in very small VLDL,Borges CM,2020,European,115078
+met-d-HDL_L,Total lipids in HDL,Borges CM,2020,European,115078
+met-d-M_HDL_PL,Phospholipids in medium HDL,Borges CM,2020,European,115078
+met-d-S_VLDL_CE,Cholesteryl esters in small VLDL,Borges CM,2020,European,115078
+met-d-LDL_C,LDL cholesterol,Borges CM,2020,European,115078
+met-d-Glucose,Glucose,Borges CM,2020,European,114867
+met-d-S_VLDL_PL,Phospholipids in small VLDL,Borges CM,2020,European,115078
+met-d-XL_HDL_P,Concentration of very large HDL particles,Borges CM,2020,European,115078
+met-d-XS_VLDL_PL_pct,Phospholipids to total lipids ratio in very small VLDL,Borges CM,2020,European,115078
+met-d-L_VLDL_PL_pct,Phospholipids to total lipids ratio in large VLDL,Borges CM,2020,European,115067
+met-d-XS_VLDL_FC_pct,Free cholesterol to total lipids ratio in very small VLDL,Borges CM,2020,European,115078
+met-d-M_VLDL_FC_pct,Free cholesterol to total lipids ratio in medium VLDL,Borges CM,2020,European,115078
+met-d-L_VLDL_PL,Phospholipids in large VLDL,Borges CM,2020,European,115078
+met-d-S_VLDL_C_pct,Cholesterol to total lipids ratio in small VLDL,Borges CM,2020,European,115078
+met-d-M_LDL_L,Total lipids in medium LDL,Borges CM,2020,European,115078
+met-d-L_VLDL_FC,Free cholesterol in large VLDL,Borges CM,2020,European,115078
+met-d-S_HDL_TG,Triglycerides in small HDL,Borges CM,2020,European,115078
+met-d-S_VLDL_PL_pct,Phospholipids to total lipids ratio in small VLDL,Borges CM,2020,European,115078

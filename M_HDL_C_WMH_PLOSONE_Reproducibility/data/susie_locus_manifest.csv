@@ -1,0 +1,3 @@
+locus,chromosome,start_bp_hg19,end_bp_hg19,lead_variant,exposure_id,outcome_id,summary_csv,ld_matrix_rds,status,notes
+chr19_APOE,19,45200000,45700000,rs12977604,met-d-M_HDL_C,ubm-b-1437,data/locus_inputs/chr19_APOE_harmonised_summary.csv,data/locus_inputs/chr19_APOE_EUR_LD.rds,restricted_input_required,Observed standard coloc.abf PP.H4=0.869; top coloc.susie PP.H4.abf=0.864; candidate shared variant rs429358.
+chr11,11,,,rs174578,met-d-M_HDL_C,ubm-b-1437,data/locus_inputs/chr11_harmonised_summary.csv,data/locus_inputs/chr11_EUR_LD.rds,restricted_input_required,Exploratory locus; no comparable WMH credible set in SuSiE.

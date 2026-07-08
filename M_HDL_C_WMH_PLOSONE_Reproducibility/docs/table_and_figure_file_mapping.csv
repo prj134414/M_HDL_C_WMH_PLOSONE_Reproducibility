@@ -1,0 +1,7 @@
+manuscript_item,source_or_generated_file,notes
+Supplementary Table S1,data/derived_public/Supplementary_Table_S1_updated.xlsx,Metabolome-wide MR screening results; M_HDL_C row updated to match final main MR analysis.
+Table 2,data/derived_public/Table2_main_MR_results.csv,Main MR results for M_HDL_C and WMH.
+Table 3/Fig 2,data/derived_public/Table3_APOE_chr19_exclusion_results.csv; data/derived_public/Figure2_forest_plot_data.csv,APOE/chromosome 19 exclusion sensitivity analyses.
+Table 4/Fig 3,data/derived_public/Table4_coloc_susie_results.csv,Colocalization and SuSiE summary. Full locus files not redistributed.
+Table 5/Fig 4,data/derived_public/Table5_ADNI_regression_summary.csv; data/derived_public/Figure4_ADNI_plot_data.csv,ADNI regression summaries without individual-level ADNI data.
+Fig 1,scripts/08_generate_tables_and_figures.R; results/figures/Fig1_study_workflow.*,Workflow figure generated from script.

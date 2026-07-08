@@ -1,0 +1,6 @@
+label,beta,ci_low,ci_high,p_value,nsnp
+Full instruments,-0.067,-0.1212,-0.0127,0.0155,85
+Exclude APOE key variants rs429358/rs7412,-0.0555,-0.1079,-0.003,0.0382,84
+Exclude APOE ±500 kb region,-0.0528,-0.1054,-0.0003,0.0487,83
+Exclude extended APOE/APOC1/TOMM40 region,-0.0528,-0.1054,-0.0003,0.0487,83
+Exclude all chromosome 19 instruments,-0.0582,-0.1118,-0.0045,0.0337,79
